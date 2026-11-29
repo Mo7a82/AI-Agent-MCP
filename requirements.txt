@@ -1,0 +1,6 @@
+google-adk>=2.15,<3
+mcp>=2.3,<3
+pytrends>=4.9.2
+pandas>=2.2
+requests>=2.32
+python-dotenv>=1.0
